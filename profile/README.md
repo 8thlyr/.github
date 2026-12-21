@@ -8,8 +8,8 @@ Open-source developer tools by [Jonathan Costin](https://github.com/jonathancost
 | Project | What it does | Lang |
 |---|---|---|
 | [**tuitree**](https://github.com/8thlyr/tuitree) | Terminal dashboard for git worktrees and GitHub pull requests | Rust |
-| [**imessage-box**](https://github.com/8thlyr/imessage-box) | Unofficial: turn a Linux/KVM server into an iMessage box with one script (headless macOS VM + BlueBubbles) | Shell |
-| [**omarchy-imessage**](https://github.com/8thlyr/omarchy-imessage) | Omarchy shell bar widget for BlueBubbles iMessage | QML |
+| [**imessage-box**](https://github.com/8thlyr/imessage-box) | Unofficial: turn a Linux/KVM server into an iMessage box with one script (headless macOS VM + BlueBubbles) | Python |
+| [**omarchy-imessage**](https://github.com/8thlyr/omarchy-imessage) | Omarchy shell bar widget for BlueBubbles iMessage | Python |
 | [**factobot**](https://github.com/8thlyr/factobot) | A Factorio benchmark for AI agents: real-time play through a CLI under human player limits | Python |
 | [**ajaia-docs**](https://github.com/8thlyr/ajaia-docs) | A collaborative document editor with live cursors, sharing and version history. Built with React, TipTap, Yjs and Cloudflare Workers. | TypeScript |
 | [**tern-hermes-chat**](https://github.com/8thlyr/tern-hermes-chat) | Chat with Hermes Agent in a native Tern block synced with your Telegram conversation. | Luau |
