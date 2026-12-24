@@ -11,9 +11,9 @@ Open-source developer tools by [Jonathan Costin](https://github.com/jonathancost
 | [**imessage-box**](https://github.com/8thlyr/imessage-box) | Unofficial: turn a Linux/KVM server into an iMessage box with one script (headless macOS VM + BlueBubbles) | Python |
 | [**omarchy-imessage**](https://github.com/8thlyr/omarchy-imessage) | Omarchy shell bar widget for BlueBubbles iMessage | Python |
 | [**factobot**](https://github.com/8thlyr/factobot) | A Factorio benchmark for AI agents: real-time play through a CLI under human player limits | Python |
+| [**runtest**](https://github.com/8thlyr/runtest) | Run test commands at background priority on macOS | Python |
 | [**ajaia-docs**](https://github.com/8thlyr/ajaia-docs) | A collaborative document editor with live cursors, sharing and version history. Built with React, TipTap, Yjs and Cloudflare Workers. | TypeScript |
 | [**tern-hermes-chat**](https://github.com/8thlyr/tern-hermes-chat) | Chat with Hermes Agent in a native Tern block synced with your Telegram conversation. | Luau |
-| [**runtest**](https://github.com/8thlyr/runtest) | Run test commands at background priority on macOS | Python |
 | [**fan-curve**](https://github.com/8thlyr/fan-curve) | macOS menu-bar fan controller driven by a temperature curve | Swift |
 <!-- PROJECTS:END -->
 
